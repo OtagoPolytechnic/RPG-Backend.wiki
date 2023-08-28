@@ -7,10 +7,12 @@
 - **Method:** POST
 - **Description:** Allow new users to create an account for logging in and connecting characters to their accounts.
 - **Example Request:**
- `{
+ ```json
+{
 "username": "bob",
 "password": "test"
-}`
+}
+```
 
 ### Login
 
@@ -18,10 +20,12 @@
 - **Method:** POST
 - **Description:** User login. Requires the token returned for accessing other features.
 - **Example Request:**
- `{
+ ```json
+ {
 "username": "bob",
 "password": "test"
-}`
+}
+```
 
 ## Character
 ### Create Character
@@ -30,11 +34,13 @@
 - **Method:** POST
 - **Description:** Craft a unique character for a user. Users have the flexibility to create multiple characters.
 - **Example Request:**
- `{
+ ```json
+ {
 "name": "bob",
 "gender": "MALE",
 "buildId": 1
-}`
+}
+```
 
 ### Get All Characters (User Logged In)
 
