@@ -67,3 +67,46 @@
 - **Endpoint:** `/builds/create`
 - **Method:** GET
 - **Description:** Specifically designed for admin users, this endpoint facilitates the seeding of a foundational set of character builds.
+
+## Items
+### Get All Builds
+- **Endpoint:** `/items`
+- **Method:** GET
+- **Description:** Get all items that have been created.
+
+### Create Item
+
+- **Endpoint:** `/items/create`
+- **Method:** POST
+- **Description:** Create a item which a character can pickup, includes name, type and level.
+- **Example Request:**
+ ```json
+{
+  "name": "test",
+  "type": "weapon",
+  "level": 1
+}
+```
+
+### Add item to players inventory
+
+- **Endpoint:** `/items/inventory`
+- **Method:** POST
+- **Description:** Add an existing item to a players inventory
+- **Example Request:**
+ ```json
+{
+  "characterId": 1,
+  "itemId": 1
+}
+```
+## NEEDS FIXING
+### Get all items in a characters inventory
+- **Endpoint:** `/items/inventory`
+- **Method:** GET
+- **Description:** The logged in user can check the inventory of the character
+
+
+
+
+
