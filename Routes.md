@@ -55,6 +55,25 @@
 - **Method:** GET
 - **Description:** Returns the character with this name, will check it is associated with user logged in.
 
+### Add item to players inventory
+
+- **Endpoint:** `/character/inventory/add`
+- **Method:** POST
+- **Description:** Add an existing item to a players inventory
+- **Example Request:**
+ ```json
+{
+  "characterId": 1,
+  "itemId": 1
+}
+```
+
+### Get the items in a characters inventory
+
+- **Endpoint:** `/character/inventory/:characterId`
+- **Method:** GET
+- **Description:** Returns all the items in the characters inventory
+
 ## Builds
 ### Browse Builds
 
@@ -100,11 +119,7 @@
   "itemId": 1
 }
 ```
-## NEEDS FIXING
-### Get all items in a characters inventory
-- **Endpoint:** `/items/inventory`
-- **Method:** GET
-- **Description:** The logged in user can check the inventory of the character
+
 
 
 
