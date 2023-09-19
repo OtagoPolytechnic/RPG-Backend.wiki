@@ -55,7 +55,7 @@
 - **Method:** GET
 - **Description:** Returns the character with this name, will check it is associated with user logged in.
 
-### Add item to players inventory
+### Add item to characters inventory (Character must belong to logged in user)
 
 - **Endpoint:** `/character/inventory/add`
 - **Method:** POST
@@ -68,7 +68,7 @@
 }
 ```
 
-### Get the items in a characters inventory
+### Get the items in a characters inventory (Character must belong to logged in user)
 
 - **Endpoint:** `/character/inventory/:characterId`
 - **Method:** GET
