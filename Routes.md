@@ -97,7 +97,7 @@
 
 - **Endpoint:** `/items/create`
 - **Method:** POST
-- **Description:** Create a item which a character can pickup, includes name, type and level.
+- **Description:** Create an item which a character can pickup, includes name, type and level.
 - **Example Request:**
  ```json
 {
@@ -107,18 +107,6 @@
 }
 ```
 
-### Add item to players inventory
-
-- **Endpoint:** `/items/inventory`
-- **Method:** POST
-- **Description:** Add an existing item to a players inventory
-- **Example Request:**
- ```json
-{
-  "characterId": 1,
-  "itemId": 1
-}
-```
 
 
 
