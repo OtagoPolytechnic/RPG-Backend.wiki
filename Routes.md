@@ -55,6 +55,21 @@
 - **Method:** GET
 - **Description:** Returns the character with this name, will check it is associated with user logged in.
 
+### Update a characters (Character must belong to logged in user)
+
+- **Endpoint:** `/character/update/:characterId`
+- **Method:** PUT
+- **Description:** Update fields within a character, allowed fields are as follows (currency, XP, location, stats)
+- **Example Request:**
+ ```json
+{
+  "currency": 150,
+  "XP": 5
+}
+```
+
+http://localhost:3000/api/v1/character/update/1
+
 ### Add item to characters inventory (Character must belong to logged in user)
 
 - **Endpoint:** `/character/inventory/add`
