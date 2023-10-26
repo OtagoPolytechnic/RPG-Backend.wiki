@@ -9,7 +9,7 @@
 - **Example Request:**
  ```json
 {
-"username": "bob",
+"username": "bobby",
 "password": "test"
 }
 ```
@@ -22,7 +22,7 @@
 - **Example Request:**
  ```json
  {
-"username": "bob",
+"username": "bobby",
 "password": "test"
 }
 ```
