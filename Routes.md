@@ -13,6 +13,19 @@
 "password": "test"
 }
 ```
+- **Example Successful Response:**
+```json {
+{
+    "msg": "User successfully registered",
+    "data": {
+        "id": 4,
+        "username": "bobbyss",
+        "role": "BASIC",
+        "createdAt": "2023-10-29T02:22:21.163Z"
+    }
+}
+}
+```
 
 ### Login
 
