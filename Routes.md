@@ -62,7 +62,7 @@
 "buildId": 1
 }
 ```
-- **Example Successful Request:**
+- **Example Successful Response:**
  ```json
  {
     "data": {
