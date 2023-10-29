@@ -24,7 +24,7 @@
         "createdAt": "2023-10-29T02:22:21.163Z"
     }
 }
-}
+
 ```
 
 ### Login
@@ -37,6 +37,14 @@
  {
 "username": "bobby",
 "password": "test"
+}
+```
+
+- **Example Successful Login:**
+ ```json
+{
+    "msg": "bobbyss successfully logged in",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwiaWF0IjoxNjk4NTQ2NTg5LCJleHAiOjE2OTg1NTAxODl9.W0qvv-HEvivYQwrydBzRETnxAipkvNQbrpRE9Or-S_E"
 }
 ```
 
