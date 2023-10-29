@@ -40,7 +40,7 @@
 }
 ```
 
-- **Example Successful Login:**
+- **Example Successful Response:**
  ```json
 {
     "msg": "bobbyss successfully logged in",
@@ -60,6 +60,28 @@
 "name": "bob",
 "gender": "MALE",
 "buildId": 1
+}
+```
+- **Example Successful Request:**
+ ```json
+ {
+    "data": {
+        "id": 5,
+        "name": "bobey",
+        "gender": "MALE",
+        "stats": {
+            "mana": 1,
+            "attack": 6,
+            "health": 6,
+            "agility": 2,
+            "defense": 4
+        },
+        "buildId": 1,
+        "userId": 4,
+        "locationId": 1,
+        "currency": 100,
+        "XP": 0
+    }
 }
 ```
 
