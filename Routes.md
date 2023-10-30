@@ -341,7 +341,7 @@ http://localhost:3000/api/v1/character/update/1
 - **Example Successful Response:**
  ```json
 {
-  "msg": "Item succesfully sold, your new balance is 165"
+  "msg": "Item successfully sold, your new balance is 165"
 }
 ```
 
