@@ -18,10 +18,10 @@
 {
     "msg": "User successfully registered",
     "data": {
-        "id": 4,
-        "username": "bobbyss",
+        "id": 1,
+        "username": "bobby",
         "role": "BASIC",
-        "createdAt": "2023-10-29T02:22:21.163Z"
+        "createdAt": "2023-10-29T23:34:21.059Z"
     }
 }
 
@@ -43,7 +43,7 @@
 - **Example Successful Response:**
  ```json
 {
-    "msg": "bobbyss successfully logged in",
+    "msg": "bobby successfully logged in",
     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwiaWF0IjoxNjk4NTQ2NTg5LCJleHAiOjE2OTg1NTAxODl9.W0qvv-HEvivYQwrydBzRETnxAipkvNQbrpRE9Or-S_E"
 }
 ```
@@ -66,8 +66,8 @@
  ```json
  {
     "data": {
-        "id": 5,
-        "name": "bobey",
+        "id": 1,
+        "name": "bob",
         "gender": "MALE",
         "stats": {
             "mana": 1,
@@ -77,7 +77,7 @@
             "defense": 4
         },
         "buildId": 1,
-        "userId": 4,
+        "userId": 3,
         "locationId": 1,
         "currency": 100,
         "XP": 0
@@ -90,13 +90,83 @@
 - **Endpoint:** `/character`
 - **Method:** GET
 - **Description:** Returns all characters associated with the user logged in.
+- **Example Successful Response:**
+ ```json
+{
+    "data": [
+        {
+            "id": 1,
+            "name": "bob",
+            "gender": "MALE",
+            "stats": {
+                "mana": 1,
+                "attack": 6,
+                "health": 6,
+                "agility": 2,
+                "defense": 4
+            },
+            "buildId": 1,
+            "userId": 3,
+            "locationId": 1,
+            "currency": 100,
+            "XP": 0,
+            "build": {
+                "id": 1,
+                "title": "Fighter",
+                "description": "The Fighter class is a skilled and fearless warrior, specializing in close combat and protecting allies with their strength and martial abilities.",
+                "stats": {
+                    "mana": 1,
+                    "attack": 6,
+                    "health": 6,
+                    "agility": 2,
+                    "defense": 4
+                }
+            }
+        }
+    ]
+}
+```
 
 ### Get Character (User Logged In)
 
-- **Endpoint:** `/character:name`
+- **Endpoint:** `/character/:name`
 - **Params:** `:name` is characters name, this is unique
 - **Method:** GET
 - **Description:** Returns the character with this name, will check it is associated with user logged in.
+- **Example Successful Response:**
+ ```json
+{
+    "data": {
+        "id": 1,
+        "name": "bob",
+        "gender": "MALE",
+        "stats": {
+            "mana": 1,
+            "attack": 6,
+            "health": 6,
+            "agility": 2,
+            "defense": 4
+        },
+        "buildId": 1,
+        "userId": 3,
+        "locationId": 1,
+        "currency": 100,
+        "XP": 0,
+        "build": {
+            "id": 1,
+            "title": "Fighter",
+            "description": "The Fighter class is a skilled and fearless warrior, specializing in close combat and protecting allies with their strength and martial abilities.",
+            "stats": {
+                "mana": 1,
+                "attack": 6,
+                "health": 6,
+                "agility": 2,
+                "defense": 4
+            }
+        }
+    }
+}
+```
 
 ### Update a characters (Character must belong to logged in user)
 
@@ -108,6 +178,29 @@
 {
   "currency": 150,
   "XP": 5
+}
+```
+- **Example Successful Response:**
+ ```json
+ {
+    "msg": "bob has been successfully updated",
+    "data": {
+        "id": 1,
+        "name": "bob",
+        "gender": "MALE",
+        "stats": {
+            "mana": 1,
+            "attack": 6,
+            "health": 6,
+            "agility": 2,
+            "defense": 4
+        },
+        "buildId": 1,
+        "userId": 3,
+        "locationId": 1,
+        "currency": 150,
+        "XP": 5
+    }
 }
 ```
 
@@ -125,12 +218,80 @@ http://localhost:3000/api/v1/character/update/1
   "itemId": 1
 }
 ```
+- **Example Successful Response:**
+ ```json
+{
+    "data": {
+        "id": 1,
+        "itemId": 1,
+        "characterId": 1
+    },
+    "updatedCharacter": {
+        "id": 1,
+        "name": "bob",
+        "gender": "MALE",
+        "stats": {
+            "mana": 1,
+            "attack": 6,
+            "health": 6,
+            "agility": 2,
+            "defense": 4
+        },
+        "buildId": 1,
+        "userId": 3,
+        "locationId": 1,
+        "currency": 140,
+        "XP": 5
+    },
+    "message": "Item added"
+}
+```
 
 ### Get the items in a characters inventory (Character must belong to logged in user)
 
 - **Endpoint:** `/character/inventory/:characterId`
 - **Method:** GET
 - **Description:** Returns all the items in the characters inventory
+- **Example Successful Response:**
+ ```json
+{
+    "data": [
+        {
+            "item": {
+                "id": 1,
+                "name": "Markos' Sword",
+                "type": "Weapon",
+                "level": 1,
+                "rarity": "Common",
+                "buyCost": 10,
+                "sellPrice": 5
+            }
+        },
+        {
+            "item": {
+                "id": 2,
+                "name": "Dani's Concentration Potion",
+                "type": "Potion",
+                "level": 1,
+                "rarity": "Uncommon",
+                "buyCost": 10,
+                "sellPrice": 5
+            }
+        },
+        {
+            "item": {
+                "id": 3,
+                "name": "Jake's Shield",
+                "type": "Shield",
+                "level": 1,
+                "rarity": "Rare",
+                "buyCost": 10,
+                "sellPrice": 5
+            }
+        }
+    ]
+}
+```
 
 ## Builds
 ### Browse Builds
@@ -164,6 +325,26 @@ http://localhost:3000/api/v1/character/update/1
   "level": 1
 }
 ```
+
+## Merchant
+### Sell Item
+- **Endpoint:** `/merchant`
+- **Method:** POST
+- **Description:** Sell an item to the merchant for its sell price. Must be in location 3.
+- **Example Request:**
+ ```json
+{
+ "characterId": 1,
+ "itemId": 1
+}
+```
+- **Example Successful Response:**
+ ```json
+{
+  "msg": "Item succesfully sold, your new balance is 165"
+}
+```
+
 
 
 
